@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@opentelemetry/api": "^1.10.0",
     "clsx": "^2.1.1",
     "framer-motion": "^11.3.8",
     "next": "^16.4.6",
