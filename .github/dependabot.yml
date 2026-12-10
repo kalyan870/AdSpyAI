@@ -13,3 +13,5 @@ updates:
     ignore:
       - dependency-name: "@react-navigation/bottom-tabs"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "@react-native-async-storage/async-storage"
+      - dependency-name: "react-native-svg"
