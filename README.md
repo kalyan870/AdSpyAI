@@ -1,5 +1,13 @@
 # AdSpy AI
 
+<!-- live-demo:start -->
+[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/AdSpyAI)
+
+**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAdSpyAI-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AdSpyAI) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/AdSpyAI)
 
 An AI-assisted ad analysis prototype with a Next.js web app and an Expo mobile companion. Provide a public Instagram Reel, TikTok, or YouTube Shorts URL as context for a structured text response. The current prototype does not fetch or inspect video frames or audio. It uses configured Groq/OpenAI text APIs when available and clearly returns illustrative demo content otherwise.
