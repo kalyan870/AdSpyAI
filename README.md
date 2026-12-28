@@ -1,9 +1,9 @@
 # AdSpy AI
 
 <!-- live-demo:start -->
-[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/AdSpyAI)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://adspyai.infinityfreeapp.com/?i=1)
 
-**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+🌐 **Live App:** [Open AdSpyAI](https://adspyai.infinityfreeapp.com/?i=1)
 
 <!-- live-demo:end -->
 
@@ -14,7 +14,7 @@ An AI-assisted ad analysis prototype with a Next.js web app and an Expo mobile c
 
 > **Project status:** portfolio prototype. The UI, demo analyzer, and configurable model integrations are present. Demo scores and generated scripts are illustrative outputs, not measured performance claims. Configure live API and payment credentials before enabling those integrations for real users.
 
-Legacy demo URL: [adspyai.infinityfreeapp.com](http://adspyai.infinityfreeapp.com). Its public page was blocked by an anti-bot check during this review, so availability and equivalence to this repository have not been verified.
+Demo screenshots below show the local project in demo mode. The hosted landing page was accessible during review.
 
 ## Product views
 
